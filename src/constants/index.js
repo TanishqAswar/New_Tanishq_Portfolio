@@ -14,6 +14,10 @@ export const navLinks = [
         title: "About",
     },
     {
+        id: "experience",
+        title: "Experience",
+    },
+    {
         id: "work",
         title: "Education",
     },
@@ -41,7 +45,7 @@ export const navLinks = [
 
 const services = [
     {
-        title: "Full-Stack Developer",
+        title: "Backend & Full-Stack",
         icon: "web",
     },
     {
@@ -56,23 +60,53 @@ const services = [
 
 const technologies = [
     { name: "C++", icon: "https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" },
-    { name: "C", icon: "https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png" },
+    { name: "Java", icon: "https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg" },
     { name: "JavaScript", icon: "https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" },
     { name: "Python", icon: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" },
-    { name: "Java", icon: "https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg" },
-    { name: "Dart", icon: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dart-logo.png" },
+    { name: "SQL", icon: "https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png" },
     { name: "Bash", icon: "https://upload.wikimedia.org/wikipedia/commons/8/82/Gnu-bash-logo.svg" },
-    { name: "React.js", icon: "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" },
     { name: "Node.js", icon: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" },
     { name: "Express", icon: "https://upload.wikimedia.org/wikipedia/commons/6/64/Expressjs.png" },
+    { name: "Spring Boot", icon: "https://upload.wikimedia.org/wikipedia/commons/7/79/Spring_Boot.svg" },
+    { name: "React.js", icon: "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" },
     { name: "Next.js", icon: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg" },
-    { name: "Tailwind CSS", icon: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" },
+    { name: "Flutter", icon: "https://upload.wikimedia.org/wikipedia/commons/1/17/Google-flutter-logo.png" },
     { name: "Material UI", icon: "https://upload.wikimedia.org/wikipedia/commons/d/d4/MUI_logo.svg" },
     { name: "MongoDB", icon: "https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg" },
     { name: "MySQL", icon: "https://upload.wikimedia.org/wikipedia/en/d/dd/MySQL_logo.svg" },
-    { name: "Git & GitHub", icon: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Git-logo.svg" },
     { name: "Docker", icon: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Docker_%28container_engine%29_logo.svg" },
+    { name: "Jenkins", icon: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Jenkins_logo.svg" },
+    { name: "Git & GitHub", icon: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Git-logo.svg" },
+    { name: "Grafana", icon: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Grafana_logo.svg" },
     { name: "Vercel", icon: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Vercel_logo_black.svg" },
+];
+
+const workExperiences = [
+    {
+        title: "Software Engineer Intern",
+        company_name: "Omnissa",
+        iconBg: "#1d1836",
+        date: "Aug 2026 - Present",
+        location: "Bengaluru, Karnataka",
+        points: [
+            "Developed automation scripts and integrated REST APIs for WS1 Access access-management workflows.",
+            "Monitored service health using Grafana, Logz, and Prometheus; investigated issues and supported system reliability.",
+            "Authored and maintained Confluence documentation for technical workflows, improving operational knowledge sharing.",
+        ],
+        technologies: ["Java", "Spring Boot", "Jenkins", "Logz", "Grafana", "Prometheus"],
+    },
+    {
+        title: "Research Intern",
+        company_name: "IIIT Lucknow",
+        iconBg: "#383E56",
+        date: "Feb 2026 - May 2026",
+        location: "Lucknow, Uttar Pradesh",
+        points: [
+            "Co-authored a blockchain-powered EHR framework achieving 0.7-1.4s secure record retrieval latency using IPFS-based decentralized storage.",
+            "Designed privacy-preserving healthcare data-sharing architecture using ABAC, CapBAC, and Zero-Knowledge Proofs, aligned with HIPAA/GDPR requirements.",
+        ],
+        technologies: ["IPFS", "Blockchain", "ABAC", "CapBAC"],
+    },
 ];
 
 const experiences = [
@@ -83,9 +117,8 @@ const experiences = [
         iconBg: "#1d1836",
         date: "Jul 2023 - Present",
         points: [
-            "CGPA: 8.61/10",
-            "Coursework: Operating System, Database Management System, Object-Oriented Programming, Data Structures and Algorithms, Computer Networks, Cloud Computing, Cryptography, Artificial Intelligence.",
-            "Domain Knowledge: GenAI Integration, Container & VM Architecture, Artificial Neural Networks, Reinforcement Learning.",
+            "CGPA: 8.76/10",
+            "Coursework: Operating Systems, DBMS, OOP, Data Structures & Algorithms, Computer Networks, Cloud Computing, Cryptography, Artificial Intelligence.",
         ],
     },
     {
@@ -134,11 +167,16 @@ const achievements = [
         link: "https://leetcode.com/u/Tanishq__/"
     },
     {
-        title: "DSA Certificates",
-        subtitle: "Data Structures & Algorithms",
-        icon: "🎓",
-        points: ["Completed comprehensive DSA certifications."],
-        link: "https://drive.google.com/drive/folders/1pbpOCNVVp4lNtfJ7FQ872HJnk-E6g0iY"
+        title: "Hackofiesta 2025",
+        subtitle: "Runner-up 🥈",
+        icon: "🏅",
+        points: ["Runner-up at Hackofiesta 2025 with CrowdInfra — a crowdsourced infrastructure demand-mapping platform."],
+    },
+    {
+        title: "AGDT Extension Hackathon",
+        subtitle: "Runner-up 🥈",
+        icon: "🏅",
+        points: ["Runner-up at AGDT Extension Hackathon with LeetVSCode — a Chrome extension integrating coding platforms with VS Code."],
     },
     {
         title: "SecuriQuest Winner",
@@ -160,19 +198,45 @@ const achievements = [
         points: ["Contributed to the Foodie delivery system and led frontend improvements."],
         link: "https://github.com/M-ayank2005/Foodie"
     },
+];
+
+const certifications = [
     {
-        title: "Hackathon SemiFinalist",
-        subtitle: "2× Times",
-        icon: "⚡",
-        points: ["Hackofiesta 2025 & AGDT Extension Hackathon semi-finalist."],
+        title: "Advanced DSA Course",
+        issuer: "IIT Kharagpur & Evolve",
+        icon: "🎓",
+    },
+    {
+        title: "Blockchain Basics",
+        issuer: "Cyfin Updraft",
+        icon: "⛓️",
+    },
+    {
+        title: "Docker Basics",
+        issuer: "Google Cloud",
+        icon: "🐳",
     },
 ];
 
 const projects = [
     {
+        name: "CrowdInfra",
+        description:
+            "Hackofiesta 2025 Runner-up. Architected a scalable Vercel edge system for real-time geospatial interactions and stress-tested 5,000+ daily events via concurrent API load simulation. Implemented 5+ REST APIs with MongoDB geospatial indexing for nearby demand discovery. Integrated Gemini API for multi-step feasibility reasoning and demand-trend prediction.",
+        tags: [
+            { name: "Next.js & Node.js", color: "blue-text-gradient" },
+            { name: "Express & MongoDB", color: "green-text-gradient" },
+            { name: "JWT", color: "pink-text-gradient" },
+            { name: "Google Maps & Gemini API", color: "orange-text-gradient" },
+        ],
+        image: crowdinfra,
+        source_code_link: "https://github.com/TanishqAswar/CrowdInfra",
+        live_link: "https://infra-crowd.vercel.app/landing",
+    },
+    {
         name: "LeetVSCode",
         description:
-            "Premium Browser Extension for DSA and CP Workflow. Engineered a Chrome extension synchronizing 3+ coding platforms (LeetCode, Codeforces, HackerRank) with local VS Code. Reduced setup time by 70% using Gemini API for AI-assisted code scaffolding. Integrated Razorpay SDK for subscription payments.",
+            "AGDT Extension Hackathon Runner-up. Engineered a Chrome extension integrating 3+ coding platforms (LeetCode, Codeforces, HackerRank) with local VS Code for automated driver-code and test-case generation. Reduced manual setup time by 70% using Gemini API for AI-assisted code scaffolding. Implemented subscription-based premium model with Razorpay SDK.",
         tags: [
             { name: "Chrome APIs", color: "blue-text-gradient" },
             { name: "Node.js", color: "green-text-gradient" },
@@ -185,30 +249,17 @@ const projects = [
         live_link: "",
     },
     {
-        name: "CrowdInfra",
+        name: "MedEcos",
         description:
-            "Crowdsourced Infrastructure Demand-Mapping Platform. Architected scalable edge network for 5,000+ DAU. Developed high-performance backend with MongoDB geospatial indexing enabling sub-second demand discovery. Integrated Google Gemini AI for feasibility analysis and demand trend detection.",
+            "Developed Android and web healthcare apps with 5 role-based dashboards and 17 modules spanning medicines, appointments, Health Vault, labs, billing, and teleconsultation. Integrated Gemini Vision AI, Vaidya AI, ABDM/ABHA, and Brevo APIs with 10 MongoDB models. Shipped signed Android APK v1.0.2 for 3 CPU architectures using Shorebird OTA, GitHub Actions CI/CD.",
         tags: [
-            { name: "Next.js & Node.js", color: "blue-text-gradient" },
-            { name: "Express & MongoDB", color: "green-text-gradient" },
-            { name: "JWT", color: "pink-text-gradient" },
-            { name: "Google Maps & Gemini API", color: "orange-text-gradient" },
-        ],
-        image: crowdinfra,
-        source_code_link: "https://github.com/TanishqAswar/CrowdInfra",
-        live_link: "https://infra-crowd.vercel.app/landing",
-    },
-    {
-        name: "Block Penguin",
-        description:
-            "Web3-Integrated 2D Arcade Game. Developed a Unity-based 2D arcade game featuring multi-level exploration. Orchestrated a Web3 game economy converting scores into blockchain tokens and ERC-721 NFTs. Integrated Thirdweb SDK for wallet connectivity and on-chain token minting.",
-        tags: [
-            { name: "Unity & C#", color: "blue-text-gradient" },
-            { name: "Thirdweb SDK", color: "green-text-gradient" },
-            { name: "Blockchain", color: "pink-text-gradient" },
+            { name: "Flutter", color: "blue-text-gradient" },
+            { name: "Node.js & MongoDB", color: "green-text-gradient" },
+            { name: "Gemini AI", color: "pink-text-gradient" },
+            { name: "Agora SDK & Shorebird OTA", color: "orange-text-gradient" },
         ],
         image: blockpenguin,
-        source_code_link: "https://github.com/TanishqAswar/Block-Penguin-mySpace",
+        source_code_link: "https://github.com/TanishqAswar",
         live_link: "",
     },
 ];
@@ -222,4 +273,4 @@ export const socialLinks = [
     { label: "Phone",    href: "tel:+919503284589",                            icon: "📞" },
 ];
 
-export { services, technologies, experiences, achievements, projects };
+export { services, technologies, experiences, workExperiences, achievements, certifications, projects };

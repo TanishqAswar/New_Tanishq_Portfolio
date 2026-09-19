@@ -2,6 +2,7 @@
 import crowdinfra from "./CrowdInfra.png";
 import leetvscode from "./LeetVSCode.png";
 import blockpenguin from "./BlockPenguin.png";
+import profile from "./profile.png";
 
 // Placeholder exports for missing assets to prevent build errors
 export const logo = null;
@@ -38,4 +39,5 @@ export {
     crowdinfra,
     leetvscode,
     blockpenguin,
+    profile,
 };

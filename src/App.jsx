@@ -5,13 +5,14 @@ import { Hero, Navbar, StarsCanvas } from './components';
 // Code-split each section — React.lazy handles the chunk; Suspense handles the wait.
 // We deliberately do NOT use a custom IntersectionObserver LazyLoad wrapper because
 // that pattern causes layout-shift scroll jumps when sections mount and expand.
-const About       = lazy(() => import('./components/About'));
-const Experience  = lazy(() => import('./components/Experience'));
-const POR         = lazy(() => import('./components/POR'));
-const Achievements= lazy(() => import('./components/Achievements'));
-const Tech        = lazy(() => import('./components/Tech'));
-const Works       = lazy(() => import('./components/Works'));
-const Contact     = lazy(() => import('./components/Contact'));
+const About          = lazy(() => import('./components/About'));
+const WorkExperience = lazy(() => import('./components/WorkExperience'));
+const Experience     = lazy(() => import('./components/Experience'));
+const POR            = lazy(() => import('./components/POR'));
+const Achievements   = lazy(() => import('./components/Achievements'));
+const Tech           = lazy(() => import('./components/Tech'));
+const Works          = lazy(() => import('./components/Works'));
+const Contact        = lazy(() => import('./components/Contact'));
 
 // Minimal inline loader — three bouncing dots
 const Loader = () => (
@@ -52,6 +53,7 @@ const App = () => (
       <div className="relative z-10">
         <Suspense fallback={<Loader />}>
           <About />
+          <WorkExperience />
           <Experience />
           <POR />
           <Achievements />

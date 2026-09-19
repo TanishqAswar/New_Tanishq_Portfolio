@@ -4,6 +4,7 @@ import Navbar from './Navbar';
 import About from './About';
 import Tech from './Tech';
 import Experience from './Experience';
+import WorkExperience from './WorkExperience';
 import Works from './Works';
 import Contact from './Contact';
 import Achievements from './Achievements';
@@ -15,6 +16,7 @@ export {
     About,
     Tech,
     Experience,
+    WorkExperience,
     Works,
     Contact,
     SolarSystem,

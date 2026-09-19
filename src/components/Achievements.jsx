@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { styles } from "../styles";
 import { SectionWrapper } from "../hoc";
 import { fadeIn, textVariant } from "../utils/motion";
-import { achievements } from "../constants";
+import { achievements, certifications } from "../constants";
 
 const AchievementCard = ({ index, title, subtitle, points, icon, link }) => (
     <motion.div
@@ -54,8 +54,34 @@ const Achievements = () => {
                     <AchievementCard key={`achievement-${index}`} index={index} {...achievement} />
                 ))}
             </div>
+
+            {/* Certifications */}
+            {certifications && certifications.length > 0 && (
+                <div className="mt-20 max-w-4xl mx-auto">
+                    <motion.div variants={textVariant()}>
+                        <p className={`${styles.sectionSubText} text-center`}>Verified credentials</p>
+                        <h2 className={`${styles.sectionHeadText} text-center mb-10`}>Certifications.</h2>
+                    </motion.div>
+                    <div className="flex flex-wrap justify-center gap-6">
+                        {certifications.map((cert, index) => (
+                            <motion.div
+                                key={`cert-${index}`}
+                                variants={fadeIn("up", "spring", index * 0.15, 0.75)}
+                                className="bg-tertiary/60 backdrop-blur-md px-6 py-5 rounded-2xl border border-white/5 hover:border-[#915eff]/30 hover:scale-[1.03] transition-all duration-300 flex items-center gap-4 min-w-[280px]"
+                            >
+                                <span className="text-3xl">{cert.icon}</span>
+                                <div>
+                                    <h4 className="text-white font-bold text-[16px]">{cert.title}</h4>
+                                    <p className="text-[#aaa6c3] text-[13px] mt-0.5">{cert.issuer}</p>
+                                </div>
+                            </motion.div>
+                        ))}
+                    </div>
+                </div>
+            )}
         </div>
     );
 };
 
 export default SectionWrapper(Achievements, "achievements");
+

@@ -75,7 +75,7 @@ const Hero = () => {
                             I am a{' '}
                             <span className='font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#915eff] to-[#c084fc]'>
                                 <Typewriter
-                                    words={['Full-Stack Developer', 'Competitive Programmer', 'Infosec Enthusiast']}
+                                    words={['Software Engineer', 'Backend & Full-Stack Developer', 'Competitive Programmer']}
                                     loop={0}
                                     cursor
                                     cursorStyle='|'
